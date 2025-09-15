@@ -1,0 +1,8 @@
+The Name of User is: hashim
+The username of this user is: hashim123
+The password of this user is: hashim345
+The Balance is:10900
+Send: 4000 on Mon Sep 15 17:58:25 PKT 2025 to hanan
+Withdrawl: 200 on Mon Sep 15 18:05:20 PKT 2025
+Send: 200 on Mon Sep 15 18:05:56 PKT 2025 to hanan
+Deposit: 300 on Mon Sep 15 18:11:26 PKT 2025

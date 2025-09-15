@@ -1,0 +1,6 @@
+The Name of User is: Manan
+The username of this user is: manan123
+The password of this user is: manan345
+The Balance is:70000
+Send: 5000 on Mon Sep 15 16:26:16 PKT 2025 to hanan
+Received: 10000 on Mon Sep 15 17:14:49 PKT 2025 from Manan

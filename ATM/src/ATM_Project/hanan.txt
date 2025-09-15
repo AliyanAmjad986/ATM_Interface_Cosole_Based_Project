@@ -1,0 +1,8 @@
+The Name of User is: hanan
+The username of this user is: hanan123
+The password of this user is: hanan345
+The Balance is:19200
+Received: 5000 on Mon Sep 15 16:26:16 PKT 2025 from hanan
+Send: 10000 on Mon Sep 15 17:14:49 PKT 2025 to Manan
+Received: 4000 on Mon Sep 15 17:58:25 PKT 2025 from hanan
+Received: 200 on Mon Sep 15 18:05:56 PKT 2025 from hanan
